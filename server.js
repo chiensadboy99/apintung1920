@@ -12,7 +12,7 @@ const PORT = process.env.PORT || 5000;
 // === Trạng thái và Cấu hình API ===
 // ===================================
 let apiResponseData = {
-    id: "@boladuas",
+    id: "NguyebTung1920",
     phien: null,
     xuc_xac_1: null,
     xuc_xac_2: null,
